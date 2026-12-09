@@ -11,5 +11,6 @@ test('Login with wrong password returns 401 error', async({request})=>
     const body= await response.json();
     expect(body).toHaveProperty('message');
     expect(body.message).toContain('Invalid Credentials');
+    console.log(body.json);
 
 })
